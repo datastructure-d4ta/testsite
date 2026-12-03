@@ -8,5 +8,5 @@ let dots=0;
         p.textContent="loading";
         dots=0;
       }
-    }, 1000);}
+    }, 1000);
       
