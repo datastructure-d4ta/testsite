@@ -1,4 +1,4 @@
-const p = document.querySelector("p");
+const p = document.getElementById("animate");
 let dots=0;
     setInterval(()=>{
       if (dots < 4){
