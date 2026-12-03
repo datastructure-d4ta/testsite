@@ -1,14 +1,15 @@
-const p = document.querySelector("p");
-async function coolLoadThing(){
-  
-    for (let i=0; i<3; i++){
-    setTimeout(()=>{
-      p.textContent+=". ";
-      if (i > 3){
+
+function coolLoadThing(){
+  const p = document.querySelector("p");
+  let dots=0;
+    setInterval(()=>{
+      if (dots < 4){
+        p.textContent+=". ";
+        dots++;
+      }else{
         p.textContent="loading";
+        dots=0;
       }
-      else if (i>2){
-        p.textContent+=".";
-    }1000)
-    }
-}
+    }, 1000);}
+coolLoadThing();
+      
